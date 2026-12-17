@@ -246,7 +246,7 @@ POST /api/v1/rooms/{token}/issues
 ```
 
 Only `category`, `subject` and `description` are required. `subject` is
-max 100 characters and `description` is max 2000 characters.
+max 100 characters and `description` is max 500 characters.
 
 Track a reported issue. The description and reporter are left out, so
 the token only shows what the reporter needs:
