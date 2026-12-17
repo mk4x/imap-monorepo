@@ -13,7 +13,12 @@ This is our exam project for DM 571 Software Engineering.
 - `frontend/` is the web app, React + TypeScript with Vite.
 
 Both used to be their own repos. They were merged in here with the history
-kept, so `git log --follow` on a file still shows its old commits.
+kept, so `git log --follow` on a file still shows its old commits. The old
+pull requests and issues are still in the old repos:
+
+- Backend: https://github.com/mk4x/imap-management-backend
+- Frontend: https://github.com/MarcusKOlsen/imap-management-frontend
+- Map engine: https://github.com/mithe24/imap
 
 ## Running it
 
