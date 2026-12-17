@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender-veil: #e5d9f2ff;
+  --color-lavender-mist: #f5efffff;
+  --color-periwinkle: #cdc1ffff;
+  --color-soft-periwinkle: #a594f9ff;
+  --color-yale-blue: #284b63ff;
+}
