@@ -41,20 +41,14 @@ for running it without Docker.
 
 ### Frontend
 
-Needs Node. The map comes from `@mithe24/map-engine` on GitHub Packages, so
-npm needs a GitHub token with `read:packages`.
+Needs Node.
 
 ```bash
 cd frontend
 cp .env.example .env
-cp .npmrc.example .npmrc
-export GITHUB_TOKEN=<your token>
 npm install
 npm run dev
 ```
-
-On Windows PowerShell set the token with `$env:GITHUB_TOKEN = "<your token>"`
-instead of `export`.
 
 Open http://localhost:5173 for the public map, or http://localhost:5173/login
 to log in as staff with the superuser from before.
@@ -64,5 +58,5 @@ to log in as staff with the superuser from before.
 `.github/workflows/backend.yml` and `.github/workflows/frontend.yml` run on
 every pull request to `main`. The backend one runs ruff, ty, the Django checks
 and pytest, and the frontend one runs prettier, eslint, tsc and the build. The
-frontend workflow needs the `GH_PACKAGES_TOKEN` secret for the same reason as
-above.
+frontend workflow needs the `GH_PACKAGES_TOKEN` secret to install the map
+engine.
