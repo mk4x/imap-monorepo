@@ -57,6 +57,7 @@ to log in as staff with the superuser from before.
 
 `.github/workflows/backend.yml` and `.github/workflows/frontend.yml` run on
 every pull request to `main`. The backend one runs ruff, ty, the Django checks
-and pytest, and the frontend one runs prettier, eslint, tsc and the build. The
-frontend workflow needs the `GH_PACKAGES_TOKEN` secret to install the map
-engine.
+and pytest, and the frontend one runs prettier, eslint, tsc and the build.
+
+The map engine package (`@mithe24/map-engine` 1.1.0) is in
+`frontend/vendor/`, so `npm install` needs no token.
