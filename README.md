@@ -59,5 +59,5 @@ to log in as staff with the superuser from before.
 every pull request to `main`. The backend one runs ruff, ty, the Django checks
 and pytest, and the frontend one runs prettier, eslint, tsc and the build.
 
-The map engine package (`@mithe24/map-engine` 1.1.0) is in
-`frontend/vendor/`, so `npm install` needs no token.
+The map engine package (`@mithe/map-engine`) is on npm, so `npm install` needs
+no token.

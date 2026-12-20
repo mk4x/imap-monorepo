@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import init, { setLogLevel, MapView } from "@mithe24/map-engine";
+import init, { setLogLevel, MapView } from "@mithe/map-engine";
 
 import { authStorage } from "../api/authStorage";
 import { issueService } from "../api/services/issueService";
